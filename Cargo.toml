@@ -1,0 +1,11 @@
+[package]
+name = "zd"
+version = "0.1.0"
+edition = "2024"
+authors = [
+"Arnold Emmanuel <arnoldemmanuel15@gmail.com>" # https://github.com/EArnold1
+]
+description = "A CLI for Zed that can launch the Zed IDE with a specified path"
+
+[dependencies]
+lexopt = "0.3.2"
