@@ -30,9 +30,12 @@ zd ./src
 
 ## Requirements
 
-- macOS
-- Zed installed and available as `Zed` on your system
+- macOS, Linux, or Windows
+- Zed installed and registered as:
+  - `open -a Zed` on macOS
+  - `zed <path>` on Linux, with `gtk-launch dev.zed.Zed <path>` as a fallback
+  - `cmd /C start "" Zed` on Windows
 
 ## Notes
 
-This tool uses the `open -a Zed` command under the hood to launch Zed.
+This tool uses the OS launcher (`open` on macOS, `zed`/`gtk-launch` on Linux, and `start` on Windows) to open Zed and then pass the requested path.
